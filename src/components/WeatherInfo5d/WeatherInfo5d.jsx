@@ -1,7 +1,6 @@
 import "./WeatherInfo5d.css";
 
 function WeatherInfo({ weather5Days }) {
-  console.log(weather5Days);
 
   let dailyForecast = {};
 
