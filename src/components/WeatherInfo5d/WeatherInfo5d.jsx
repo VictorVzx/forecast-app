@@ -37,8 +37,7 @@ function WeatherInfo({ weather5Days }) {
           />
           <p>{forecast.weather[0].description}</p>
           <p>
-            {Math.round(forecast.main.temp_min)}ºC min /{" "}
-            {Math.round(forecast.main.temp_max)}ºC máx
+            {Math.round(forecast.main.temp_min)}ºC min / {Math.round(forecast.main.temp_max)}ºC máx
           </p>
         </div>
       ))}
